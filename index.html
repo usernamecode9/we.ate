@@ -6,6 +6,11 @@
 <title>we.ate</title>
 <meta name="claude:search" content="we.ate, a personal diet tracker. Add your own foods with nutrition per 100 g, build meals, and see total calories, protein, carbs and fat in grams against daily goals. Tick meals as done and get reminders at meal times. Similar to a macro or calorie counter.">
 <meta name="theme-color" content="#0a0909">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="we.ate">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🥗%3C/text%3E%3C/svg%3E">
 <style>
 :root{--bg:#eef2ef;--card:#fff;--ink:#12261e;--mute:#5d6f67;--line:#d6dfda;--accent:#1f8a70;--onaccent:#fff;--p:#3a6fd8;--c:#d99a12;--f:#d0537a;--warn:#fff3d6;--warnink:#5a4300;
@@ -422,5 +427,6 @@ setInterval(check,20000);
  DB.collection('data/users/'+UID).onSnapshot(apply,function(){DB=null;sst('Sync unavailable. Saved on this device.')});
 }catch(e){sst('Saved on this device only.')}})();
 </script>
+<script>if('serviceWorker' in navigator&&location.protocol.indexOf('http')===0){window.addEventListener('load',function(){try{navigator.serviceWorker.register('sw.js').catch(function(){})}catch(e){}})}</script>
 </body>
 </html>
